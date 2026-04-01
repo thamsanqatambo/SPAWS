@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spaws Grooming</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Patua+One&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="topbar">
+        <p>Please bring proof of rabies vaccine to all grooming appointments.</p>
+    </div>
+
+    <header class="site-nav">
+        <div class="container nav-inner">
+            <a href="#home" class="logo">
+                <span class="logo-main">SPAWS</span>
+                <span class="logo-sub">GROOMING</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#faqs">FAQs</a></li>
+                <li><a href="#memberships">Memberships</a></li>
+                <li><a href="#book">Book a Groomer</a></li>
+                <li><a href="#footer" class="nav-cta">Call Us</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="container hero-content">
+                <div class="hero-card">
+                    <h1>Professional Grooming<br>&amp; Self-Serve Bathing Stations</h1>
+                    <div class="hero-actions">
+                        <a href="#book" class="btn btn-dark">Book a Professional Groomer</a>
+                        <a href="#memberships" class="btn btn-sage">Memberships</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="intro" id="about">
+            <div class="container narrow text-center">
+                <h2>Welcome to Spaws Grooming in Rexburg, Idaho</h2>
+                <p>Looking for a professional dog grooming salon in Rexburg? Look no further than Spaws Grooming! Our experienced groomers provide top-notch grooming services, including haircuts and baths, using only the best products and techniques. We also offer self-service dog grooming options and sell top-quality dog products and treats. Whether you’re looking for customized grooming services or high-quality dog supplies, Spaws Grooming has you covered. Contact us today to schedule an appointment and give your furry friend the pampering they deserve!</p>
+            </div>
+        </section>
+
+        <section class="services" id="services">
+            <div class="container">
+                <h2 class="text-center">What’s Included in a Professional Grooming Session?</h2>
+
+                <div class="service-grid">
+                    <div class="service-item">
+                        <img src="https://cdn-icons-png.flaticon.com/512/2804/2804764.png" alt="Bath and blowdry icon">
+                        <h3>Bath &amp; Blowdry</h3>
+                    </div>
+
+                    <div class="service-item">
+                        <img src="https://cdn-icons-png.flaticon.com/512/1077/1077533.png" alt="Haircut and nails icon">
+                        <h3>Haircut &amp; Nails</h3>
+                    </div>
+
+                    <div class="service-item">
+                        <img src="https://cdn-icons-png.flaticon.com/512/616/616408.png" alt="Dog icon">
+                        <h3>Anal Glands Checked</h3>
+                    </div>
+
+                    <div class="service-item">
+                        <img src="https://cdn-icons-png.flaticon.com/512/3047/3047928.png" alt="Comb icon">
+                        <h3>Ears Cleaned</h3>
+                    </div>
+                </div>
+
+                <div class="text-center">
+                    <a href="#book" class="btn btn-sage">Book a Grooming Session</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="pricing" id="pricing">
+    <div class="container">
+        <div class="pricing-header text-center">
+            <h2>Pricing</h2>
+            <p>Choose between professional groomer services and self-serve bathing options.</p>
+        </div>
+
+        <div class="pricing-tabs text-center">
+            <button class="price-tab active-tab" data-price-tab="groomer" type="button">Groomer</button>
+            <button class="price-tab" data-price-tab="self-serve" type="button">Self Serve</button>
+        </div>
+
+        <div class="pricing-panel active-panel" id="groomerPanel">
+            <h3 class="text-center">Groomer Prices</h3>
+
+            <div class="price-list-grid">
+                <article class="price-card">
+                    <h4>Full Grooming</h4>
+                    <p>Small Dog, Up to 15 lbs</p>
+                    <div class="price-value">$60</div>
+                </article>
+
+                <article class="price-card">
+                    <h4>Full Grooming</h4>
+                    <p>Medium Dog, 16 to 45 lbs</p>
+                    <div class="price-value">$80</div>
+                </article>
+
+                <article class="price-card">
+                    <h4>Full Grooming</h4>
+                    <p>Large Dog, 46 to 80 lbs</p>
+                    <div class="price-value">$95</div>
+                </article>
+
+                <article class="price-card">
+                    <h4>Full Grooming</h4>
+                    <p>X Large Dog, 80 plus lbs</p>
+                    <div class="price-value">$125</div>
+                </article>
+
+                <article class="price-card">
+                    <h4>Sanitary Groom</h4>
+                    <p>Small Dog, Up to 15 lbs</p>
+                    <div class="price-value">$40</div>
+                </article>
+
+                <article class="price-card">
+                    <h4>Sanitary Groom</h4>
+                    <p>Medium Dog, 16 to 45 lbs</p>
+                    <div class="price-value">$50</div>
+                </article>
+
+                <article class="price-card">
+                    <h4>Sanitary Groom</h4>
+                    <p>Large Dog, 45 to 80 lbs</p>
+                    <div class="price-value">$60</div>
+                </article>
+
+                <article class="price-card">
+                    <h4>Sanitary Groom</h4>
+                    <p>X Large Dog, 81 lbs plus</p>
+                    <div class="price-value">$70</div>
+                </article>
+
+                <article class="price-card">
+                    <h4>Nail Trim Only</h4>
+                    <p>Quick standalone nail trim service</p>
+                    <div class="price-value">$10</div>
+                </article>
+
+                <article class="price-card">
+                    <h4>Bath Only</h4>
+                    <p>Basic bath service</p>
+                    <div class="price-value">$35</div>
+                </article>
+
+                <article class="price-card featured-price">
+                    <h4>Bath Only Subscription</h4>
+                    <p>Monthly bath plan</p>
+                    <div class="price-value">$39<span>/month</span></div>
+                </article>
+            </div>
+
+            <div class="text-center pricing-cta">
+                <a href="booking.html" class="btn btn-sage">Book Groomer</a>
+            </div>
+        </div>
+
+        <div class="pricing-panel" id="selfServePanel">
+            <h3 class="text-center">Self Serve Prices, Walk Ins Only</h3>
+
+            <div class="price-list-grid self-serve-grid">
+                <article class="price-card">
+                    <h4>One Time</h4>
+                    <p>Single self-serve wash visit</p>
+                    <div class="price-value">$15</div>
+                </article>
+
+                <article class="price-card featured-price">
+                    <h4>Unlimited</h4>
+                    <p>Monthly self-serve wash plan</p>
+                    <div class="price-value">$19<span>/month</span></div>
+                </article>
+            </div>
+
+            <div class="text-center pricing-cta">
+                <a href="booking.html" class="btn btn-sage">Sign Up and Book</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+        <section class="daycare-interest" id="book">
+            <div class="container">
+                <div class="interest-card text-center">
+                    <h2>New Daycare &amp; Boarding Option</h2>
+                    <p>As part of our expansion to the Yellowstone location, Spaws Grooming is adding daycare and boarding services to give pet owners more flexible care options. This new service is designed to support busy schedules, increase convenience, and create a safe, structured environment for your dog.</p>
+
+                    <div class="service-grid" style="margin-top: 50px;">
+                        <div class="service-item">
+                            <img src="https://cdn-icons-png.flaticon.com/512/616/616408.png" alt="Daycare icon">
+                            <h3>Daycare Drop In</h3>
+                            <p>$30 per day</p>
+                        </div>
+
+                        <div class="service-item">
+                            <img src="https://cdn-icons-png.flaticon.com/512/1998/1998627.png" alt="Weekly package icon">
+                            <h3>Weekly Package</h3>
+                            <p>$225 per week</p>
+                        </div>
+
+                        <div class="service-item">
+                            <img src="https://cdn-icons-png.flaticon.com/512/616/616430.png" alt="Monthly package icon">
+                            <h3>Monthly Package</h3>
+                            <p>$625 per month</p>
+                        </div>
+
+                        <div class="service-item">
+                            <img src="https://cdn-icons-png.flaticon.com/512/1946/1946488.png" alt="Boarding icon">
+                            <h3>Boarding</h3>
+                            <p>Starting around $35 per night</p>
+                        </div>
+                    </div>
+
+                    <div style="margin-top: 40px;">
+                        <h3>What’s Included</h3>
+                        <p>Our daycare packages include socializing, feeding and water breaks, kenneled rest times, and treat time. Monthly daycare packages also include one free grooming session each month.</p>
+                    </div>
+
+                    <div style="margin-top: 30px;">
+                        <h3>Requirements</h3>
+                        <p>Dogs must be spayed or neutered and up to date on vaccinations. If your dog needs special food because of allergies, owners must provide it.</p>
+                    </div>
+
+                    <div style="margin-top: 30px;">
+                        <h3>Hours</h3>
+                        <p>Daycare and kenneling hours are planned for 8:00 a.m. to 6:00 p.m., with early drop off available at 7:30 a.m.</p>
+                    </div>
+
+                    <div style="margin-top: 30px;">
+                        <h3>Special Offers</h3>
+                        <p>Enjoy 20 percent off grooming after a 3 day boarding stay, and 10 percent off boarding stays over 7 days.</p>
+                    </div>
+
+                    <button class="btn btn-sage" id="daycareToggle" style="margin-top: 35px;">Request Daycare Info</button>
+
+                    <div class="hidden-box" id="daycareForm">
+                        <p class="success-msg">Thanks for your interest in daycare and boarding. Add your contact form, waitlist form, or booking widget here.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="faqs" id="faqs">
+            <div class="container narrow">
+                <h2>FAQs</h2>
+
+                <div class="faq-container">
+                    <div class="faq-item active">
+                        <button class="faq-btn">What is a self-service dog grooming service? <span>+</span></button>
+                        <div class="faq-panel">
+                            <p>A self-service dog grooming service allows pet owners to bathe their dogs themselves using the facility’s equipment and supplies.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-btn">What equipment and supplies are provided? <span>+</span></button>
+                        <div class="faq-panel">
+                            <p>We provide shampoos, conditioners, towels, brushes, dryers, and tub access to make bath time easy.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-btn">Do I need to make an appointment? <span>+</span></button>
+                        <div class="faq-panel">
+                            <p>Professional grooming requires an appointment. Self-service stations may accept walk-ins based on availability.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-btn">How much does it cost? <span>+</span></button>
+                        <div class="faq-panel">
+                            <p>One-time self-service is $15. Unlimited self-service is $19 per month.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-btn">Do you offer daycare or boarding? <span>+</span></button>
+                        <div class="faq-panel">
+                            <p>Yes. As part of our Yellowstone expansion, we are adding daycare and boarding services with daily, weekly, and monthly options.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-btn">What are the daycare requirements? <span>+</span></button>
+                        <div class="faq-panel">
+                            <p>Dogs must be spayed or neutered, current on vaccinations, and owners must provide special food if needed because of allergies.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3>Spaws Grooming</h3>
+                    <p>Professional grooming, self-serve bathing stations, daycare, and boarding in Rexburg, Idaho.</p>
+                </div>
+
+                <div>
+                    <h3>Contact</h3>
+                    <p>Call Us</p>
+                    <p>Rexburg, Idaho</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Spaws Grooming. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="spaws.js"></script>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Groomer | Spaws Grooming</title>
+    <meta name="description" content="Request a grooming, daycare, or boarding appointment with Spaws Grooming in Rexburg, Idaho.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Patua+One&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="topbar">
+        <p>Please bring proof of rabies vaccine to all grooming appointments.</p>
+    </div>
+
+    <header class="site-nav">
+        <div class="container nav-inner">
+            <a href="index.html#home" class="logo" aria-label="Spaws Grooming home">
+                <span class="logo-main">SPAWS</span>
+                <span class="logo-sub">GROOMING</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks" type="button">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="index.html#pricing">Pricing</a></li>
+                <li><a href="index.html#faqs">FAQs</a></li>
+                <li><a href="index.html#memberships">Memberships</a></li>
+                <li><a href="booking.html">Book a Groomer</a></li>
+                <li><a href="#footer" class="nav-cta">Call Us</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <section class="intro">
+            <div class="container narrow text-center">
+                <h1>Book a Groomer</h1>
+                <p>Use this page to request grooming, daycare, or boarding services. This form helps customers share the details needed before scheduling an appointment.</p>
+            </div>
+        </section>
+
+        <section class="daycare-interest">
+            <div class="container">
+                <div class="interest-card">
+                    <h2 class="text-center">Appointment Request</h2>
+
+                    <form class="booking-form" id="bookingForm">
+                        <label for="ownerName">Owner Name</label>
+                        <input type="text" id="ownerName" name="ownerName" required>
+
+                        <label for="dogName">Dog Name</label>
+                        <input type="text" id="dogName" name="dogName" required>
+
+                        <label for="serviceType">Service Type</label>
+                        <select id="serviceType" name="serviceType" required>
+                            <option value="">Select a service</option>
+                            <option value="grooming">Grooming</option>
+                            <option value="self-service">Self-Service Wash</option>
+                            <option value="daycare">Daycare</option>
+                            <option value="boarding">Boarding</option>
+                        </select>
+
+                        <label for="appointmentDate">Preferred Date</label>
+                        <input type="date" id="appointmentDate" name="appointmentDate" required>
+
+                        <label for="notes">Notes</label>
+                        <textarea id="notes" name="notes" rows="5" placeholder="Tell us anything important about your dog or appointment needs."></textarea>
+
+                        <button class="btn btn-sage" type="submit">Submit Request</button>
+                        <p id="bookingMessage" class="recommend-result"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3>Spaws Grooming</h3>
+                    <p>Professional grooming, self-service bathing stations, daycare, and boarding in Rexburg, Idaho.</p>
+                </div>
+
+                <div>
+                    <h3>Contact</h3>
+                    <p>Call Us</p>
+                    <p>Rexburg, Idaho</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> Spaws Grooming. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="spaws.js"></script>
+</body>
+</html>
